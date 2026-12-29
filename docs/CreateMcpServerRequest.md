@@ -1,0 +1,56 @@
+# CreateMcpServerRequest
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**McpServer** | Pointer to [**CreateMcpServerRequestMcpServer**](CreateMcpServerRequestMcpServer.md) |  | [optional] 
+
+## Methods
+
+### NewCreateMcpServerRequest
+
+`func NewCreateMcpServerRequest() *CreateMcpServerRequest`
+
+NewCreateMcpServerRequest instantiates a new CreateMcpServerRequest object
+This constructor will assign default values to properties that have it defined,
+and makes sure properties required by API are set, but the set of arguments
+will change when the set of required properties is changed
+
+### NewCreateMcpServerRequestWithDefaults
+
+`func NewCreateMcpServerRequestWithDefaults() *CreateMcpServerRequest`
+
+NewCreateMcpServerRequestWithDefaults instantiates a new CreateMcpServerRequest object
+This constructor will only assign default values to properties that have it defined,
+but it doesn't guarantee that properties required by API are set
+
+### GetMcpServer
+
+`func (o *CreateMcpServerRequest) GetMcpServer() CreateMcpServerRequestMcpServer`
+
+GetMcpServer returns the McpServer field if non-nil, zero value otherwise.
+
+### GetMcpServerOk
+
+`func (o *CreateMcpServerRequest) GetMcpServerOk() (*CreateMcpServerRequestMcpServer, bool)`
+
+GetMcpServerOk returns a tuple with the McpServer field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMcpServer
+
+`func (o *CreateMcpServerRequest) SetMcpServer(v CreateMcpServerRequestMcpServer)`
+
+SetMcpServer sets McpServer field to given value.
+
+### HasMcpServer
+
+`func (o *CreateMcpServerRequest) HasMcpServer() bool`
+
+HasMcpServer returns a boolean if a field has been set.
+
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+
